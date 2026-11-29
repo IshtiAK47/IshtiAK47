@@ -1,40 +1,34 @@
-# Hi, I'm Ishtiak 👋
+# Ishtiak Mahmood
 
-🎓 **3rd-year BSc Engineering student (ICT)**  
-💻 **Aspiring Software Engineer**  
+BSc Engineering Student in Information and Communication Technology (ICT)  
+Aspiring Software Engineer
 
----
+## About
 
-## 🚀 About Me
+I am an ICT undergraduate at **Chandpur Science and Technology University**, interested in software engineering, problem-solving, and building practical applications.
 
-I'm a passionate and disciplined **software engineering student** who enjoys building real-world applications and deeply understanding computer science fundamentals.
+My focus is on strengthening computer science fundamentals while developing the skills to design and build reliable software.
 
-- 🔧 Strong foundation in **C++**, **Data Structures & Algorithms**
-- 🌐 Primary stack: **JavaScript & Python**
-- 🧠 I love Learn-by-teaching mindset (Feynman-style learning)
-- 📱 Interested in **desktop & Android app development**
-- 🌱 Focused on **clean code, problem-solving, and system thinking**
+- Developing proficiency in **C, C++, JavaScript, and Python**
+- Practicing data structures, algorithms, and problem-solving
+- Interested in backend development, desktop applications, and software architecture
+- Value clean code, continuous learning, and understanding how systems work
 
----
+## Technical Skills
 
-## 🛠️ Tech Stack
+**Programming Languages:** C, C++, JavaScript, Python
 
-**Languages**
-- C / C++
-- JavaScript / TypeScript
+**Computer Science:** Data Structures and Algorithms, Object-Oriented Programming, Computer Networks, Operating Systems
 
-**Core CS**
-- Data Structures & Algorithms  
-- Object-Oriented Programming  
-- Computer Networks (Basics)  
-- Operating Systems (Fundamentals)
+**Tools and Technologies:** Git, GitHub, Qt, Next.js, Node.js
 
-**Tools & Platforms**
-- Git & GitHub  
-- Qt (Desktop Applications)  
-- Android (APK-based apps)  
-- Linux (Basic usage)
+## Coding Profiles
 
----
+- [LeetCode](https://leetcode.com/u/Ishtiak47/)
+- [HackerRank](https://www.hackerrank.com/profile/Ishtiak47)
+- [Codeforces](https://codeforces.com/profile/IshtiakMahmood)
 
-⭐ *“Consistency beats intensity. Every single time. But Obsession hits harder than both.”*
+## Connect
+
+- [Facebook](https://www.facebook.com/Ishtiak47)
+- [GitHub](https://github.com/Ishtiak47)
