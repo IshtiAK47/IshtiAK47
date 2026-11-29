@@ -10,7 +10,7 @@
 I'm a passionate and disciplined **software engineering student** who enjoys building real-world applications and deeply understanding computer science fundamentals.
 
 - 🔧 Strong foundation in **C++**, **Data Structures & Algorithms**
-- 🌐 Primary stack: **JavaScript & TypeScript**
+- 🌐 Primary stack: **JavaScript & Python**
 - 🧠 I love Learn-by-teaching mindset (Feynman-style learning)
 - 📱 Interested in **desktop & Android app development**
 - 🌱 Focused on **clean code, problem-solving, and system thinking**
