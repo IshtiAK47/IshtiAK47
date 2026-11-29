@@ -42,10 +42,6 @@ I am an Information and Communication Technology (ICT) undergraduate focused on 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ishtiak47&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=Ishtiak47&theme=transparent&hide_border=true" height="165" alt="GitHub Streak" />
-</p>
-
 ### Competitive Programming
 
 <p align="left">
